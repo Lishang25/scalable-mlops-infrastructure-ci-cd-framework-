@@ -13,7 +13,7 @@ This project focuses on building a robust and scalable MLOps pipeline to automat
 
 **Experiment Tracking / Model Versioning** : MLflow
 
-**Continuous Deployment(CD)** : Deploys FastAPI in AWS EKS(kubernetes cluster) for real-time and batch predictions. 
+**Continuous Deployment(CD)** : Deploys FastAPI in AWS EKS(kubernetes cluster) for real-time and batch predictions
 
 **Continuous Monitoring(CM)** : Integrating the ‘/metrics’ method of  FastAPI in Prometheus and visualizes endpoints in Grafana.  
 
