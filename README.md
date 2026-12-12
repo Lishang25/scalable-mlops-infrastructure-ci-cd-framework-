@@ -9,7 +9,7 @@ This project focuses on building a robust and scalable MLOps pipeline to automat
 
 **Data Versioning** : DVC
 
-**Continuous Integration(CI)** : Triggered through ‘main.yml’ , building the code (docker), tests the code(Pytest),pushes the docker image to AWS ECR. 
+**Continuous Integration(CI)** : Triggered through ‘main.yml’ , building the code (docker), tests the code(Pytest),pushes the docker image to AWS ECR
 
 **Experiment Tracking / Model Versioning** : MLflow
 
