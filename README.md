@@ -17,7 +17,7 @@ This project focuses on building a robust and scalable MLOps pipeline to automat
 
 **Continuous Monitoring(CM)** : Integrating the ‘/metrics’ method of  FastAPI in Prometheus and visualizes endpoints in Grafana
 
-**Continuous Training(CT)** : Triggers code execution through GitHub Actions when new data is pushed to the remote DVC location and committed to Git. 
+**Continuous Training(CT)** : Triggers code execution through GitHub Actions when new data is pushed to the remote DVC location and committed to Git
 
 **Drift Monitoring** : Uses a Streamlit app to monitor data drift, target drift, and performs data quality checks
 
