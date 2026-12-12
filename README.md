@@ -7,7 +7,7 @@ This project focuses on building a robust and scalable MLOps pipeline to automat
 
 ## Key Features :
 
-**Data Versioning** : DVD
+**Data Versioning** : DVEE
 
 **Continuous Integration(CI)** : Triggered through ‘main.yml’ , building the code (docker), tests the code(Pytest),pushes the docker image to AWS ECR. 
 
